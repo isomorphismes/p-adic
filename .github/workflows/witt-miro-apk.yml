@@ -2,7 +2,7 @@ name: Witt MIRO APK
 
 on:
   push:
-    branches: [main]
+    branches: [p-adic]
     paths:
       - "android/**"
       - ".github/workflows/witt-miro-apk.yml"

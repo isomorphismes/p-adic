@@ -4,7 +4,7 @@ Small interactive pictures for p-adic/Witt-vector ideas.
 
 ## Witt-vector ring sketch
 
-[Live preview](https://htmlpreview.github.io/?https://github.com/isomorphisms/p-adic/blob/main/index.html)
+[Live preview](https://htmlpreview.github.io/?https://github.com/isomorphismes/p-adic/blob/p-adic/index.html)
 
 Open `index.html` in a browser.
 
