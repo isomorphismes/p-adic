@@ -59,3 +59,14 @@ use 3 × 2 instead by replacing the middle power with its base in both
 the third ghost and the matching balance proof term. The general prefix
 and balance laws still hold. The Agda fixture must reject 6 ≡ 24, and
 the Idriç program must differ from the TSV only on this new row.
+
+## Nine-row replay
+
+The expanded suite passed with Agda 2.6.4.3 and the Idriç frontend
+`740bbf2b1d9e811fd00c719c3473eede17ceea3b` using Chez 10.4.1. Both
+rejected the out-of-range digit and the depth-two third-ghost query.
+Changing only the middle power broke the third-coordinate balance proof
+in each language. Changing the corresponding proof term as well let
+both cores check, but the new Agda equality failed with 6 versus 24
+and the Idriç output changed on exactly the new TSV row. The earlier
+version pair above was used for the original eight rows.
