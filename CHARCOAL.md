@@ -20,3 +20,15 @@ The existing public test signer, package and version are retained. The maintaine
 API29/API34 appearance/state execution and physical C67 acceptance remain
 NOT_RUN. Existing host/native compilation and palette-copy checks cannot
 establish those results. No installed app or public deployment is changed.
+
+## Host geometry check
+
+Run `python3 tests/witt-sectors.py` with Playwright Chromium installed.
+Set `CHROMIUM` to use an existing Chromium executable. The test selects
+five different digits at prime five, then changes the third digit alone.
+It checks the expected SVG sectors, place labels, nodes and keyboard focus.
+It also renders the actual vertex and fragment strings from the Android
+source in WebGL 1 and samples inner and outer sectors away from the path.
+SVG and GLES use different angular origins and senses. Both count the
+digits outward from x0. This check covers the shaders on the host.
+The Android input route and installed application still need device tests.
