@@ -25,6 +25,11 @@ binary-third-one = refl
 ternary-two : Digit 3
 ternary-two = later-digit (later-digit first-digit)
 
+ternary-middle-two :
+  evaluate-ghosts three three-coordinates ((first-digit , ternary-two) , first-digit) ≡
+  ((0 , 6) , 24)
+ternary-middle-two = refl
+
 ternary-third-one :
   evaluate-ghosts three three-coordinates ((ternary-two , first-digit) , later-digit first-digit) ≡
   ((2 , 8) , 521)

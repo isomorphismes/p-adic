@@ -36,7 +36,7 @@ polynomials at these digits and depths.
 - Agda 2.6.3 using its builtins. From the `agda` directory,
   check `WittFixtures.agda` with
   `agda --safe --without-K --no-libraries -i . WittFixtures.agda`.
-  The module imports all proofs and checks the eight rows in `fixtures.tsv` as
+  The module imports all proofs and checks the nine rows in `fixtures.tsv` as
   definitional equalities.
 - Idriç compiler revision
   `2bce7677f513d711875e978bd6f5ad28b9e54d58`, built with Chez Scheme 10.4.1.
@@ -52,3 +52,10 @@ polynomials at these digits and depths.
   at the invalid value or ghost projection. In a clean copy of each core,
   changing only the final coefficient in `level_two` or `third-ghost`
   from (p^2) to (p) must fail to check the unchanged balance proof.
+
+The ternary middle digit distinguishes the power from a linear term.
+For (0,2,0) the third ghost is 3 × 2³ = 24. In a disposable copy,
+use 3 × 2 instead by replacing the middle power with its base in both
+the third ghost and the matching balance proof term. The general prefix
+and balance laws still hold. The Agda fixture must reject 6 ≡ 24, and
+the Idriç program must differ from the TSV only on this new row.

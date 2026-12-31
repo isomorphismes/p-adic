@@ -12,6 +12,10 @@ binary_second = Second binary_first (DigitStep DigitZero)
 ternary_second : Coordinates 3 2
 ternary_second = Second (First PrimeThree (DigitStep (DigitStep DigitZero))) DigitZero
 
+ternary_middle_two : Coordinates 3 3
+ternary_middle_two =
+  Third (Second (First PrimeThree DigitZero) (DigitStep (DigitStep DigitZero))) DigitZero
+
 quinary_four : Digit 5
 quinary_four = DigitStep (DigitStep (DigitStep (DigitStep DigitZero)))
 
@@ -40,6 +44,7 @@ main = do
   observe "binary_second" binary_second
   observe "binary_third_zero" (Third binary_second DigitZero)
   observe "binary_third_one" (Third binary_second (DigitStep DigitZero))
+  observe "ternary_middle_two" ternary_middle_two
   observe "ternary_third_one" (Third ternary_second (DigitStep DigitZero))
   observe "ternary_third_two" (Third ternary_second (DigitStep (DigitStep DigitZero)))
   observe "quinary_third_zero" (Third quinary_second DigitZero)
