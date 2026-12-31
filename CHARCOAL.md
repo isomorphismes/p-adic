@@ -1,7 +1,7 @@
 # Charcoal presentation
 
-Shared presentation owner: android-NDK `e8b67dfc67776c2b8da919785d15f38d68c91db0`.
-The four resource files are byte-checked against that owner.
+Shared presentation owner: android-NDK `38d6899706d855201239d86e1629e2620c0e8821`.
+The seven shared resource files are byte-checked against that owner.
 The application explicitly uses its fullscreen charcoal theme, independent of
 system night mode. Startup windows, framework dialogs and system bars use the
 same fixed palette.
